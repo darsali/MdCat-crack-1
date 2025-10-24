@@ -1,0 +1,12 @@
+
+            {/* All Test Past Papers Section */}
+            <div className="mt-8 md:mt-12">
+              <div className="grid grid-cols-1 gap-6">
+                <div className="bg-gradient-to-br from-orange-50 to-orange-100 rounded-2xl shadow-lg p-8 border-2 border-orange-200 hover:shadow-2xl transition-all">
+                  <div className="text-5xl mb-4 text-center">📄</div>
+                  <h4 className="text-2xl font-bold text-gray-900 mb-2 text-center">All Test Past Papers</h4>
+                  <p className="text-gray-600 text-center mb-4">Access previous years' papers and practice tests</p>
+                  <div className="bg-orange-200 text-orange-800 px-4 py-2 rounded-lg text-center text-sm font-semibold mb-4">Complete Archive</div>
+                </div>
+              </div>
+            </div>
